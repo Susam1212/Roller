@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Roller
+Comment=A simple, adaptive die roller for GNOME
+Exec=roller
+Icon=io.github.Susam1212.Roller
+Terminal=false
+Type=Application
+Categories=Utility;GTK;GNOME;
+Keywords=dice;die;roll;random;board;game;
+StartupNotify=true

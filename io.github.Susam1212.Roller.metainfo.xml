@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.Susam1212.Roller</id>
+  <name>Roller</name>
+  <summary>Dice rolling application</summary>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <url type="homepage">https://github.com/Susam1212/Roller</url>
+  <developer id="io.github.susam1212">
+    <name>Susam1212</name>
+  </developer>
+  <description>
+    <p>Roll dice quickly with a clean desktop interface.</p>
+  </description>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Main application window</caption>
+      <image>https://raw.githubusercontent.com/Susam1212/Roller/main/screenshots/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <launchable type="desktop-id">io.github.Susam1212.Roller.desktop</launchable>
+  <releases>
+    <release version="0.1.0" date="2026-12-19">
+      <description>
+        <p>Initial release.</p>
+      </description>
+    </release>
+  </releases>
+</component>
