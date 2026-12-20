@@ -38,4 +38,4 @@ modules:
       - type: git
         url: https://github.com/Susam1212/Roller.git
         tag: v0.1.0
-        commit: 0030de6107a160b303d6bad45c0c137fa81b0d8e
+        commit: a8f9fade98bd42b296b5f9e95c172c6a75544375
